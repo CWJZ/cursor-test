@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AniWave · 二次元动漫站</title>
+  <meta name="description" content="AniWave 是一个现代化的动漫资讯与追番网站，发现热门番剧、查看排行榜、探索分类。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark">アニ</span>
+        <span class="brand-text">AniWave</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#trending" data-link>热门</a>
+        <a href="#ranking" data-link>排行榜</a>
+        <a href="#genres" data-link>分类</a>
+        <a href="#seasonal" data-link>本季新番</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 21l-4.3-4.3M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索番剧 / 角色…" autocomplete="off" />
+        </div>
+        <button class="btn-ghost" id="themeToggle" title="切换主题">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 英雄轮播 -->
+  <section class="hero" id="home">
+    <div class="hero-slides" id="heroSlides"></div>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <main class="container">
+    <!-- 统计条 -->
+    <section class="stats" id="statsBar"></section>
+
+    <!-- 热门推荐 -->
+    <section class="section" id="trending">
+      <div class="section-head">
+        <h2>🔥 热门推荐</h2>
+        <p>正在被全网热追的高人气番剧</p>
+      </div>
+      <div class="card-grid" id="trendingGrid"></div>
+    </section>
+
+    <!-- 排行榜 -->
+    <section class="section" id="ranking">
+      <div class="section-head">
+        <h2>🏆 评分排行榜</h2>
+        <p>由观众投票产生的高分神作</p>
+      </div>
+      <ol class="rank-list" id="rankList"></ol>
+    </section>
+
+    <!-- 分类 -->
+    <section class="section" id="genres">
+      <div class="section-head">
+        <h2>🎭 浏览分类</h2>
+        <p>点击标签筛选你喜欢的题材</p>
+      </div>
+      <div class="genre-chips" id="genreChips"></div>
+      <div class="card-grid" id="genreGrid"></div>
+    </section>
+
+    <!-- 本季新番 -->
+    <section class="section" id="seasonal">
+      <div class="section-head">
+        <h2>🌸 本季新番</h2>
+        <p>2026 春季档正在播出</p>
+      </div>
+      <div class="card-grid" id="seasonalGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <span class="brand-mark">アニ</span>
+        <span class="brand-text">AniWave</span>
+        <p class="muted">用爱发电的二次元追番社区 · 仅供学习演示</p>
+      </div>
+      <div class="footer-cols">
+        <div><h4>发现</h4><a href="#trending">热门</a><a href="#ranking">排行榜</a><a href="#genres">分类</a></div>
+        <div><h4>关于</h4><a href="#">团队介绍</a><a href="#">联系我们</a><a href="#">加入我们</a></div>
+        <div><h4>社区</h4><a href="#">论坛</a><a href="#">动态广场</a><a href="#">同好群组</a></div>
+      </div>
+    </div>
+    <p class="copyright">© 2026 AniWave Demo. Made with 💜 for anime fans.</p>
+  </footer>
+
+  <!-- 详情弹窗 -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card" id="modalCard" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <!-- 回到顶部 -->
+  <button class="to-top" id="toTop" title="回到顶部">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
